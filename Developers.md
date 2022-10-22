@@ -4,9 +4,6 @@ We will describe how to test changes made to local code using docker (based on [
 Prerequisites:
 * code cloned locally
 * installed [docker engine](https://docs.docker.com/engine/install/) 
-* (optional) 
-  * set up 2FA for your github account
-  * set up [verified commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification) ([GPG](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#gpg-commit-signature-verification))
 
 1. Create new branch before making changes to the code
 2. Make changes to the code
