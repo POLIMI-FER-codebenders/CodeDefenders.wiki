@@ -13,4 +13,4 @@ Prerequisites:
 6. Update .env file with codedefenders version that you are using ("dev")
 7. Bring up containers with: `docker compose up`
 8. App should be listening on `localhost:8080`
-9. When you are done with testing run: `docker compose down`(if you want to clear data add `--volumes` flag)
+9. When you are done with testing run: `docker compose down` (if you want to clear data add `--volumes` flag)
