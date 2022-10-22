@@ -1,5 +1,5 @@
 
-We will describe how to test changes made to local code using docker
+We will describe how to test changes made to local code using docker (based on [official documentation](https://github.com/POLIMI-FER-codebenders/CodeDefenders/blob/master/docs/Docker.md) )
 
 Prerequisites:
 * code cloned locally
