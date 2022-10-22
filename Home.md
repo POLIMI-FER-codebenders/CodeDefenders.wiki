@@ -2,6 +2,6 @@ Welcome to the CodeDefenders wiki!
 
 
 
-<h1>Developers</h1>
+<h2>Developers</h2>
 
 Checkout [instructions](https://github.com/POLIMI-FER-codebenders/CodeDefenders/wiki/Developers) for setting up local development
