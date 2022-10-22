@@ -28,7 +28,7 @@ Prerequisites:
 * (optional) set up [verified commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification) ([GPG](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#gpg-commit-signature-verification))
 
 Steps:
-1. Commit your changes
+1. Commit (&sign) your changes
 2. Push commits to remote branch
 3. Open pull request
 4. Add other team member(s) as reviewers
