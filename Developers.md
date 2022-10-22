@@ -4,7 +4,7 @@ We will describe how to test changes made to local code using docker (based on [
 
 
 Prerequisites:
-* code cloned locally
+* repository cloned locally
 * installed [docker engine](https://docs.docker.com/engine/install/) 
 
 Steps:
